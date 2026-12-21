@@ -1,7 +1,7 @@
 <div align="center">
 
   <img
-    src="./assets/github-glass-badge.png"
+    src="./assets/allrightCyou-glass-card.png"
     alt="allrightCyou Glass Profile Card"
     width="420"
   />
